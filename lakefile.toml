@@ -1,0 +1,5 @@
+name = "doubao-nobel-wfh-remote-work-rct-econ-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
